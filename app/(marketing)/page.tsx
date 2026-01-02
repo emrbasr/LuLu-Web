@@ -21,10 +21,10 @@ export default function Home() {
           </ClerkLoading>
           <ClerkLoaded>
             <SignedOut>
-              <SignUpButton mode="modal" fallbackRedirectUrl="/">
+              <SignUpButton mode="modal" fallbackRedirectUrl="/learn">
                 <Button size="lg" variant="third" className="w-full">Get Started</Button>
               </SignUpButton>
-              <SignInButton mode="modal" fallbackRedirectUrl="/">
+              <SignInButton mode="modal" fallbackRedirectUrl="/learn">
                 <Button size="lg" variant="primaryOutline" className="w-full">I already have an account</Button>
               </SignInButton>
             </SignedOut>
